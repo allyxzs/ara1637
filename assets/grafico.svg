@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="370" viewBox="0 0 980 370">
+<rect width="100%" height="100%" fill="#070b14"/>
+<text x="30" y="42" fill="#fff" font-size="26" font-family="sans-serif">ARA 1637 · Ocean Currents Explorer — demo</text>
+<text x="30" y="90" fill="#dbeafe" font-size="15">transport_sv</text><rect x="300" y="70" width="560.0" height="26" rx="8" fill="#a3e635"/><text x="870.0" y="90" fill="#fff" font-size="15">57.6</text>
+<text x="30" y="142" fill="#dbeafe" font-size="15">travel_1000km_days</text><rect x="300" y="122" width="62.5" height="26" rx="8" fill="#22d3ee"/><text x="372.5" y="142" fill="#fff" font-size="15">6.43</text>
+<text x="30" y="194" fill="#dbeafe" font-size="15">heat_transport_proxy</text><rect x="300" y="174" width="33.6" height="26" rx="8" fill="#a3e635"/><text x="343.6" y="194" fill="#fff" font-size="15">3.456</text>
+<text x="30" y="246" fill="#dbeafe" font-size="15">deflection_index</text><rect x="300" y="226" width="210.0" height="26" rx="8" fill="#22d3ee"/><text x="520.0" y="246" fill="#fff" font-size="15">21.6</text>
+<text x="30" y="298" fill="#dbeafe" font-size="15">tidal_range_proxy_m</text><rect x="300" y="278" width="36.9" height="26" rx="8" fill="#a3e635"/><text x="346.9" y="298" fill="#fff" font-size="15">3.8</text>
+</svg>
